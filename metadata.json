@@ -1,0 +1,6 @@
+{
+  "name": "Wonny — Groseil William Voice Concierge",
+  "description": "Multilingual Gemini 4 Live voice assistant and minimalist editorial portfolio promoting Groseil William and his career across English, French, Spanish, Portuguese, and Korean.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
